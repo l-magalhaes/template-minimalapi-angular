@@ -1,0 +1,17 @@
+body {
+    margin: 0;
+    font-family: Arial, Roboto, sans-serif
+}
+
+.po-toaster {
+    position: fixed !important;
+    top: 16px !important;
+    right: 16px !important;
+    bottom: auto !important;
+    left: auto !important;
+    z-index: 9999;
+}
+
+.po-toaster .po-toaster-container {
+    max-width: 420px;
+}
